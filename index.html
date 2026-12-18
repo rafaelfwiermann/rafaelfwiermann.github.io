@@ -3,13 +3,70 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mundo em Segundos</title>
-<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.6;color:#111}h1{font-size:32px}a{color:#1d4ed8}</style>
+<title>Mundo em Segundos — curiosidades e ciência com fonte</title>
+<meta name="description" content="Curiosidades e ciência com fonte: um fato surpreendente por vídeo, em cerca de um minuto, com a fonte pra você conferir.">
+<link rel="canonical" href="https://rafaelfwiermann.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mundo em Segundos">
+<meta property="og:title" content="Mundo em Segundos — curiosidades e ciência com fonte">
+<meta property="og:description" content="Curiosidades e ciência com fonte: um fato surpreendente por vídeo, em cerca de um minuto, com a fonte pra você conferir.">
+<meta property="og:url" content="https://rafaelfwiermann.github.io/">
+<meta property="og:image" content="https://rafaelfwiermann.github.io/img/mascote.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/mascote.jpg">
+<link rel="alternate" type="application/rss+xml" title="Mundo em Segundos" href="/feed.xml">
+<link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
-<h1>Mundo em Segundos</h1>
-<p>Canal de vídeos curtos de curiosidades e educação-ciência no YouTube: <a href="https://www.youtube.com/@mundoemsegundosbr">youtube.com/@mundoemsegundosbr</a>.</p>
-<p>O aplicativo "Mundo em Segundos" é uma ferramenta interna usada exclusivamente pelo dono do canal para publicar os vídeos do canal e acompanhar o desempenho deles por meio das APIs oficiais do YouTube.</p>
-<p><a href="privacidade.html">Política de Privacidade</a></p>
+<div class="envolve">
+<header class="topo">
+<a href="/"><img src="/img/mascote.jpg" alt="Mascote globinho do Mundo em Segundos" width="52" height="52"></a>
+<div><a class="nome" href="/">Mundo em Segundos</a><br><span class="handle">@mundoemsegundosbr</span></div>
+<a class="busca" href="/busca/" aria-label="Buscar fatos">🔍</a>
+</header>
+<section class="hero">
+<span class="selo">Curiosidades e ciência com fonte</span>
+<div class="mascote"><img src="/img/mascote.jpg" alt="Mascote globinho com cronômetro na cabeça">
+<span>1 MIN POR FATO</span></div>
+<h1>O mundo é <span class="am">estranho.</span> A gente prova em <span class="ci">segundos.</span></h1>
+<p>Um fato novo todo dia, direto ao ponto — e com a fonte pra você conferir.</p>
+<div class="plataformas"><a href="https://www.youtube.com/@mundoemsegundosbr">▶ YouTube</a><span aria-disabled="true">TikTok · em breve</span><span aria-disabled="true">Instagram · em breve</span></div>
+</section><h2 class="secao">Estreia em 19 de dezembro</h2>
+<p>Os primeiros fatos entram no ar a partir de 19/12, três por dia.
+Segue o canal no YouTube pra pegar desde o primeiro.</p>
+<footer class="rodape">
+<p><strong style="color:#fff">Mundo em Segundos</strong> — curiosidades e ciência com fonte.</p>
+<p><a href="/sobre/">Sobre</a> · <a href="/onde-assistir/">Onde assistir</a> ·
+<a href="/busca/">Busca</a> · <a href="/feed.xml">RSS</a> · <a href="/privacidade.html">Privacidade</a></p>
+<p class="app">O aplicativo "Mundo em Segundos" é uma ferramenta interna usada exclusivamente
+pelo dono do canal para publicar os vídeos do canal e acompanhar o desempenho deles por meio
+das APIs oficiais do YouTube. <a href="/privacidade.html">Política de Privacidade</a>.</p>
+</footer>
+</div>
+<nav class="nav-inferior" aria-label="Navegação principal">
+<a href="/"><span class="ic">⌂</span>Início</a>
+<a href="/#ultimos"><span class="ic">▶</span>Vídeos</a>
+<a href="/#temas"><span class="ic">▦</span>Temas</a>
+<a href="/sobre/"><span class="ic">ⓘ</span>Sobre</a>
+</nav>
+<script>
+document.querySelectorAll('[data-youtube]').forEach(function(el){
+ el.addEventListener('click',function(){
+  var id=el.getAttribute('data-youtube');
+  el.parentElement.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+
+   '?autoplay=1&rel=0" title="Vídeo do YouTube" allow="autoplay; encrypted-media" allowfullscreen></iframe>';
+ });});
+var cap=document.getElementById('captura');
+if(cap){cap.addEventListener('submit',function(e){e.preventDefault();
+ document.getElementById('captura-msg').textContent=
+ 'A captura abre em breve. Por enquanto, segue o canal no YouTube pra não perder nenhum fato.';});}
+document.querySelectorAll('[data-filtro]').forEach(function(b){
+ b.addEventListener('click',function(){
+  document.querySelectorAll('[data-filtro]').forEach(function(x){x.classList.remove('ativo')});
+  b.classList.add('ativo');var f=b.getAttribute('data-filtro');
+  document.querySelectorAll('.grade .card').forEach(function(c){
+   c.style.display=(f==='todos'||c.getAttribute('data-categoria')===f)?'':'none';});
+ });});
+</script>
 </body>
 </html>

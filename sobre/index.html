@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sobre | Mundo em Segundos</title>
+<meta name="description" content="O canal, o mascote e o método: curiosidade com fonte, em segundos.">
+<link rel="canonical" href="https://rafaelfwiermann.github.io/sobre/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mundo em Segundos">
+<meta property="og:title" content="Sobre | Mundo em Segundos">
+<meta property="og:description" content="O canal, o mascote e o método: curiosidade com fonte, em segundos.">
+<meta property="og:url" content="https://rafaelfwiermann.github.io/sobre/">
+<meta property="og:image" content="https://rafaelfwiermann.github.io/img/mascote.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/mascote.jpg">
+<link rel="alternate" type="application/rss+xml" title="Mundo em Segundos" href="/feed.xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<div class="envolve">
+<header class="topo">
+<a href="/"><img src="/img/mascote.jpg" alt="Mascote globinho do Mundo em Segundos" width="52" height="52"></a>
+<div><a class="nome" href="/">Mundo em Segundos</a><br><span class="handle">@mundoemsegundosbr</span></div>
+<a class="busca" href="/busca/" aria-label="Buscar fatos">🔍</a>
+</header>
+<h1 style="font-size:2.2rem">Sobre o Mundo em Segundos</h1>
+<div class="banner"><img src="/img/banner.jpg" alt="Banner do canal com o mascote globinho"></div>
+<p>Um fato surpreendente por vídeo, em cerca de um minuto, três vezes ao dia —
+sempre com a fonte citada, pra você conferir em vez de só acreditar.</p>
+<h2 class="secao">O mascote</h2>
+<p>O globinho de olhos enormes e cronômetro na cabeça é a testemunha do canal:
+ele reage ao fato junto com você. Não apresenta, não explica — espanta-se.</p>
+<h2 class="secao">O método</h2>
+<p>Toda curiosidade nasce de uma fonte nomeada, citada na descrição do vídeo e
+na página do fato aqui no site. Se a fonte mudar ou a gente errar, corrige-se
+na página do fato e nos comentários do vídeo.</p>
+<div class="plataformas"><a href="https://www.youtube.com/@mundoemsegundosbr">▶ YouTube</a><span aria-disabled="true">TikTok · em breve</span><span aria-disabled="true">Instagram · em breve</span></div>
+<h2 class="secao">Aplicativo interno</h2>
+<p>O aplicativo "Mundo em Segundos" é uma ferramenta interna usada exclusivamente
+pelo dono do canal para publicar os vídeos do canal e acompanhar o desempenho
+deles por meio das APIs oficiais do YouTube.
+<a href="/privacidade.html">Política de Privacidade</a>.</p>
+<footer class="rodape">
+<p><strong style="color:#fff">Mundo em Segundos</strong> — curiosidades e ciência com fonte.</p>
+<p><a href="/sobre/">Sobre</a> · <a href="/onde-assistir/">Onde assistir</a> ·
+<a href="/busca/">Busca</a> · <a href="/feed.xml">RSS</a> · <a href="/privacidade.html">Privacidade</a></p>
+<p class="app">O aplicativo "Mundo em Segundos" é uma ferramenta interna usada exclusivamente
+pelo dono do canal para publicar os vídeos do canal e acompanhar o desempenho deles por meio
+das APIs oficiais do YouTube. <a href="/privacidade.html">Política de Privacidade</a>.</p>
+</footer>
+</div>
+<nav class="nav-inferior" aria-label="Navegação principal">
+<a href="/"><span class="ic">⌂</span>Início</a>
+<a href="/#ultimos"><span class="ic">▶</span>Vídeos</a>
+<a href="/#temas"><span class="ic">▦</span>Temas</a>
+<a href="/sobre/"><span class="ic">ⓘ</span>Sobre</a>
+</nav>
+<script>
+document.querySelectorAll('[data-youtube]').forEach(function(el){
+ el.addEventListener('click',function(){
+  var id=el.getAttribute('data-youtube');
+  el.parentElement.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+
+   '?autoplay=1&rel=0" title="Vídeo do YouTube" allow="autoplay; encrypted-media" allowfullscreen></iframe>';
+ });});
+var cap=document.getElementById('captura');
+if(cap){cap.addEventListener('submit',function(e){e.preventDefault();
+ document.getElementById('captura-msg').textContent=
+ 'A captura abre em breve. Por enquanto, segue o canal no YouTube pra não perder nenhum fato.';});}
+document.querySelectorAll('[data-filtro]').forEach(function(b){
+ b.addEventListener('click',function(){
+  document.querySelectorAll('[data-filtro]').forEach(function(x){x.classList.remove('ativo')});
+  b.classList.add('ativo');var f=b.getAttribute('data-filtro');
+  document.querySelectorAll('.grade .card').forEach(function(c){
+   c.style.display=(f==='todos'||c.getAttribute('data-categoria')===f)?'':'none';});
+ });});
+</script>
+</body>
+</html>

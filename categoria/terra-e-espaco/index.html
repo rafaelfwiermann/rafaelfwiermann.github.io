@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terra e espaço | Mundo em Segundos</title>
+<meta name="description" content="O planeta, o céu e as contas que não fecham na intuição.">
+<link rel="canonical" href="https://rafaelfwiermann.github.io/categoria/terra-e-espaco/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mundo em Segundos">
+<meta property="og:title" content="Terra e espaço | Mundo em Segundos">
+<meta property="og:description" content="O planeta, o céu e as contas que não fecham na intuição.">
+<meta property="og:url" content="https://rafaelfwiermann.github.io/categoria/terra-e-espaco/">
+<meta property="og:image" content="https://rafaelfwiermann.github.io/img/mascote.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/mascote.jpg">
+<link rel="alternate" type="application/rss+xml" title="Mundo em Segundos" href="/feed.xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<div class="envolve">
+<header class="topo">
+<a href="/"><img src="/img/mascote.jpg" alt="Mascote globinho do Mundo em Segundos" width="52" height="52"></a>
+<div><a class="nome" href="/">Mundo em Segundos</a><br><span class="handle">@mundoemsegundosbr</span></div>
+<a class="busca" href="/busca/" aria-label="Buscar fatos">🔍</a>
+</header>
+<p class="migalha"><a href="/">Início</a> › Temas</p>
+<h1 style="font-size:2.2rem">Terra e espaço</h1><p>O planeta, o céu e as contas que não fecham na intuição.</p>
+<p><a class="btn" href="https://www.youtube.com/playlist?list=PLUe32XlIl0es">▶ Playlist no YouTube</a></p>
+<p>Os primeiros fatos deste tema entram em breve.</p>
+<footer class="rodape">
+<p><strong style="color:#fff">Mundo em Segundos</strong> — curiosidades e ciência com fonte.</p>
+<p><a href="/sobre/">Sobre</a> · <a href="/onde-assistir/">Onde assistir</a> ·
+<a href="/busca/">Busca</a> · <a href="/feed.xml">RSS</a> · <a href="/privacidade.html">Privacidade</a></p>
+<p class="app">O aplicativo "Mundo em Segundos" é uma ferramenta interna usada exclusivamente
+pelo dono do canal para publicar os vídeos do canal e acompanhar o desempenho deles por meio
+das APIs oficiais do YouTube. <a href="/privacidade.html">Política de Privacidade</a>.</p>
+</footer>
+</div>
+<nav class="nav-inferior" aria-label="Navegação principal">
+<a href="/"><span class="ic">⌂</span>Início</a>
+<a href="/#ultimos"><span class="ic">▶</span>Vídeos</a>
+<a href="/#temas"><span class="ic">▦</span>Temas</a>
+<a href="/sobre/"><span class="ic">ⓘ</span>Sobre</a>
+</nav>
+<script>
+document.querySelectorAll('[data-youtube]').forEach(function(el){
+ el.addEventListener('click',function(){
+  var id=el.getAttribute('data-youtube');
+  el.parentElement.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+
+   '?autoplay=1&rel=0" title="Vídeo do YouTube" allow="autoplay; encrypted-media" allowfullscreen></iframe>';
+ });});
+var cap=document.getElementById('captura');
+if(cap){cap.addEventListener('submit',function(e){e.preventDefault();
+ document.getElementById('captura-msg').textContent=
+ 'A captura abre em breve. Por enquanto, segue o canal no YouTube pra não perder nenhum fato.';});}
+document.querySelectorAll('[data-filtro]').forEach(function(b){
+ b.addEventListener('click',function(){
+  document.querySelectorAll('[data-filtro]').forEach(function(x){x.classList.remove('ativo')});
+  b.classList.add('ativo');var f=b.getAttribute('data-filtro');
+  document.querySelectorAll('.grade .card').forEach(function(c){
+   c.style.display=(f==='todos'||c.getAttribute('data-categoria')===f)?'':'none';});
+ });});
+</script>
+</body>
+</html>

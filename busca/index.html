@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Busca | Mundo em Segundos</title>
+<meta name="description" content="Busque entre todos os fatos do canal.">
+<link rel="canonical" href="https://rafaelfwiermann.github.io/busca/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mundo em Segundos">
+<meta property="og:title" content="Busca | Mundo em Segundos">
+<meta property="og:description" content="Busque entre todos os fatos do canal.">
+<meta property="og:url" content="https://rafaelfwiermann.github.io/busca/">
+<meta property="og:image" content="https://rafaelfwiermann.github.io/img/mascote.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/mascote.jpg">
+<link rel="alternate" type="application/rss+xml" title="Mundo em Segundos" href="/feed.xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<div class="envolve">
+<header class="topo">
+<a href="/"><img src="/img/mascote.jpg" alt="Mascote globinho do Mundo em Segundos" width="52" height="52"></a>
+<div><a class="nome" href="/">Mundo em Segundos</a><br><span class="handle">@mundoemsegundosbr</span></div>
+<a class="busca" href="/busca/" aria-label="Buscar fatos">🔍</a>
+</header>
+<h1 style="font-size:2.2rem">Buscar fatos</h1>
+<form class="busca-form" id="busca-form" role="search">
+<label for="q" hidden>Buscar</label>
+<input id="q" type="search" placeholder="Ex.: coração, Saturno, camarão…" autocomplete="off">
+<button class="btn" type="submit">Buscar</button></form>
+<div id="resultados" class="grade" aria-live="polite"></div>
+<script>
+var dados=[];fetch('/busca.json').then(function(r){return r.json()}).then(function(d){dados=d;mostrar('')});
+function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+function mostrar(q){var res=dados.filter(function(f){
+ return norm(f.titulo+' '+f.fato+' '+f.tags.join(' ')).indexOf(norm(q))>=0});
+ document.getElementById('resultados').innerHTML=res.map(function(f){
+  return '<a class="card" href="'+f.url+'"><span class="thumb"><img src="'+f.thumb+
+  '" alt="" loading="lazy"></span><p class="cat">'+f.categoria+'</p><h3>'+f.titulo+'</h3></a>'}).join('')
+  ||'<p>Nenhum fato encontrado.</p>'}
+document.getElementById('busca-form').addEventListener('submit',function(e){
+ e.preventDefault();mostrar(document.getElementById('q').value)});
+document.getElementById('q').addEventListener('input',function(e){mostrar(e.target.value)});
+</script>
+<footer class="rodape">
+<p><strong style="color:#fff">Mundo em Segundos</strong> — curiosidades e ciência com fonte.</p>
+<p><a href="/sobre/">Sobre</a> · <a href="/onde-assistir/">Onde assistir</a> ·
+<a href="/busca/">Busca</a> · <a href="/feed.xml">RSS</a> · <a href="/privacidade.html">Privacidade</a></p>
+<p class="app">O aplicativo "Mundo em Segundos" é uma ferramenta interna usada exclusivamente
+pelo dono do canal para publicar os vídeos do canal e acompanhar o desempenho deles por meio
+das APIs oficiais do YouTube. <a href="/privacidade.html">Política de Privacidade</a>.</p>
+</footer>
+</div>
+<nav class="nav-inferior" aria-label="Navegação principal">
+<a href="/"><span class="ic">⌂</span>Início</a>
+<a href="/#ultimos"><span class="ic">▶</span>Vídeos</a>
+<a href="/#temas"><span class="ic">▦</span>Temas</a>
+<a href="/sobre/"><span class="ic">ⓘ</span>Sobre</a>
+</nav>
+<script>
+document.querySelectorAll('[data-youtube]').forEach(function(el){
+ el.addEventListener('click',function(){
+  var id=el.getAttribute('data-youtube');
+  el.parentElement.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+
+   '?autoplay=1&rel=0" title="Vídeo do YouTube" allow="autoplay; encrypted-media" allowfullscreen></iframe>';
+ });});
+var cap=document.getElementById('captura');
+if(cap){cap.addEventListener('submit',function(e){e.preventDefault();
+ document.getElementById('captura-msg').textContent=
+ 'A captura abre em breve. Por enquanto, segue o canal no YouTube pra não perder nenhum fato.';});}
+document.querySelectorAll('[data-filtro]').forEach(function(b){
+ b.addEventListener('click',function(){
+  document.querySelectorAll('[data-filtro]').forEach(function(x){x.classList.remove('ativo')});
+  b.classList.add('ativo');var f=b.getAttribute('data-filtro');
+  document.querySelectorAll('.grade .card').forEach(function(c){
+   c.style.display=(f==='todos'||c.getAttribute('data-categoria')===f)?'':'none';});
+ });});
+</script>
+</body>
+</html>
