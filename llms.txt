@@ -1,0 +1,24 @@
+# Mundo em Segundos
+
+> Curiosidades e ciência com fonte: um fato surpreendente por vídeo, em cerca de um minuto, com a fonte pra você conferir. Canal @mundoemsegundosbr no YouTube, com um fato novo três vezes ao dia. Cada página de fato traz a resposta direta, o vídeo e a fonte nomeada para conferência.
+
+## Fatos publicados
+
+
+## Temas
+
+- [Seu corpo em segundos](https://rafaelfwiermann.github.io/categoria/seu-corpo-em-segundos/): O que o seu corpo faz sem você perceber.
+- [Terra e espaço](https://rafaelfwiermann.github.io/categoria/terra-e-espaco/): O planeta, o céu e as contas que não fecham na intuição.
+- [Animais impossíveis](https://rafaelfwiermann.github.io/categoria/animais-impossiveis/): Bichos que fazem o que não devia dar pra fazer.
+- [Objetos com história](https://rafaelfwiermann.github.io/categoria/objetos-com-historia/): Coisas do dia a dia com uma origem que ninguém conta.
+
+## Canal
+
+- [Onde assistir](https://rafaelfwiermann.github.io/onde-assistir/): todas as plataformas do canal.
+- [Sobre](https://rafaelfwiermann.github.io/sobre/): o canal, o mascote e o método (fonte sempre).
+- [YouTube](https://www.youtube.com/@mundoemsegundosbr): vídeos novos 3x ao dia.
+
+## Optional
+
+- [RSS](https://rafaelfwiermann.github.io/feed.xml): feed dos fatos publicados.
+- [Texto completo dos fatos](https://rafaelfwiermann.github.io/llms-full.txt): todos os fatos em Markdown.

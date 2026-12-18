@@ -1,3 +1,23 @@
+# Mundo em Segundos: queremos ser encontrados e citados (busca e IA de
+# busca liberadas); nao autorizamos uso para treino de modelos.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+Disallow: /
+
 User-agent: *
 Allow: /
+
 Sitemap: https://rafaelfwiermann.github.io/sitemap.xml
