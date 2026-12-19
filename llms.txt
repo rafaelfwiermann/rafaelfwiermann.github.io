@@ -4,6 +4,7 @@
 
 ## Fatos publicados
 
+- [Um chocolate no bolso criou o micro-ondas?](https://rafaelfwiermann.github.io/fato/018-um-chocolate-no-bolso-criou-o-micro-ondas/): Em 1945, perto de um radar, a barra de chocolate de Percy Spencer derreteu no bolso dele. Fonte: Smithsonian Institution, na história do inventor do micro-ondas.
 - [Na montanha, a água ferve a menos de 100 °C?](https://rafaelfwiermann.github.io/fato/017-na-montanha-a-agua-ferve-a-menos-de-100-c/): Ferver não é sinônimo de 100 °C: com menos pressão do ar, a água ferve mais fria e cozinha mais devagar. Fonte: USDA FSIS, High Altitude Cooking and Food Safety.
 - [Seu coração bate 100 mil vezes por dia?](https://rafaelfwiermann.github.io/fato/016-seu-coracao-bate-100-mil-vezes-por-dia/): Mais de 100 mil batimentos por dia e mais de 2,6 bilhões numa vida média. Fonte: Cleveland Clinic.
 
