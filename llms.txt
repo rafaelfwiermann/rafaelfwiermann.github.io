@@ -4,6 +4,9 @@
 
 ## Fatos publicados
 
+- [O Post-it nasceu de uma cola que não colava?](https://rafaelfwiermann.github.io/fato/026-o-post-it-nasceu-de-uma-cola-que-nao-colava/): A cola fraca de 1968 virou marcador de hinário em 1974 e só chegou às lojas em 1980. Fonte: National Inventors Hall of Fame, na história da invenção do Post-it.
+- [Você gira a 1.674 km/h — parado?](https://rafaelfwiermann.github.io/fato/025-voce-gira-a-1-674-km-h-parado/): No Equador, a superfície da Terra se move a cerca de 1.674 km/h — e você vai junto sem sentir. Fonte: Encyclopaedia Britannica — How Fast Does Earth Spin?.
+- [Uma colher de estrela de nêutrons: 1 bilhão de toneladas?](https://rafaelfwiermann.github.io/fato/024-uma-colher-de-estrela-de-neutrons-1-bilhao-de-toneladas/): Estrelas de nêutrons comprimem até duas massas solares em ~20 km; uma colher pesaria um bilhão de toneladas. Fonte: NASA, missão NICER.
 - [O axolote conserta o próprio coração?](https://rafaelfwiermann.github.io/fato/023-o-axolote-conserta-o-proprio-coracao/): Membros, medula, retina e tecido cardíaco: a regeneração mais ampla de um vertebrado adulto. Fonte: Current Biology (2018).
 - [O furo da tampa da caneta pode salvar uma vida?](https://rafaelfwiermann.github.io/fato/022-o-furo-da-tampa-da-caneta-pode-salvar-uma-vida/): Aquele furinho no topo da tampa não é defeito: é segurança, para reduzir o risco de sufocamento. Fonte: Design Museum, na ficha da Bic Cristal.
 - [Oxford é mais velha que o Império Asteca?](https://rafaelfwiermann.github.io/fato/021-oxford-e-mais-velha-que-o-imperio-asteca/): Ensino em Oxford já em 1096; Tenochtitlán, a capital asteca, só por volta de 1325. Fonte: Encyclopaedia Britannica, no fato sobre universidades antigas.
