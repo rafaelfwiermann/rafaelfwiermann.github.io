@@ -4,6 +4,11 @@
 
 ## Fatos publicados
 
+- [Por que +1 no terremoto libera 32x mais energia?](https://rafaelfwiermann.github.io/fato/029-por-que-1-no-terremoto-libera-32x-mais-energia/): A escala de magnitude é logarítmica: um número inteiro a mais libera cerca de 32 vezes mais energia. Fonte: USGS, Earthquake Magnitude, Energy Release, and Shaking Intensity.
+- [A Lua está fugindo da Terra — e um dia o eclipse acaba?](https://rafaelfwiermann.github.io/fato/043-a-lua-esta-fugindo-da-terra-e-um-dia-o-eclipse-acaba/): A Lua se afasta 3,8 cm por ano, empurrada pela própria maré da Terra — medido com laser nos espelhos da Apollo. Um dia ela fica pequena demais pro eclipse total. Fonte: NASA GSFC.
+- [Nasceu com até 300 ossos — hoje, 206?](https://rafaelfwiermann.github.io/fato/028-nasceu-com-ate-300-ossos-hoje-206/): Recém-nascidos têm 275 a 300 ossos; adultos, 206 — o resto se fundiu crescendo. Fonte: Cleveland Clinic.
+- [Os anéis de Saturno estão caindo em chuva?](https://rafaelfwiermann.github.io/fato/052-os-aneis-de-saturno-estao-caindo-em-chuva/): Saturno perde cerca de 10.000 kg de gelo por segundo dos anéis — uma chuva que pode apagar os anéis em menos de 100 milhões de anos. Fonte: NASA Science.
+- [A água-viva que volta a ser jovem?](https://rafaelfwiermann.github.io/fato/027-a-agua-viva-que-volta-a-ser-jovem/): Turritopsis dohrnii reverte ao estágio juvenil e recomeça o ciclo de vida. Fonte: Smithsonian Magazine / PNAS.
 - [O Post-it nasceu de uma cola que não colava?](https://rafaelfwiermann.github.io/fato/026-o-post-it-nasceu-de-uma-cola-que-nao-colava/): A cola fraca de 1968 virou marcador de hinário em 1974 e só chegou às lojas em 1980. Fonte: National Inventors Hall of Fame, na história da invenção do Post-it.
 - [Você gira a 1.674 km/h — parado?](https://rafaelfwiermann.github.io/fato/025-voce-gira-a-1-674-km-h-parado/): No Equador, a superfície da Terra se move a cerca de 1.674 km/h — e você vai junto sem sentir. Fonte: Encyclopaedia Britannica — How Fast Does Earth Spin?.
 - [Uma colher de estrela de nêutrons: 1 bilhão de toneladas?](https://rafaelfwiermann.github.io/fato/024-uma-colher-de-estrela-de-neutrons-1-bilhao-de-toneladas/): Estrelas de nêutrons comprimem até duas massas solares em ~20 km; uma colher pesaria um bilhão de toneladas. Fonte: NASA, missão NICER.
@@ -22,6 +27,7 @@
 - [Terra e espaço](https://rafaelfwiermann.github.io/categoria/terra-e-espaco/): O planeta, o céu e as contas que não fecham na intuição.
 - [Animais impossíveis](https://rafaelfwiermann.github.io/categoria/animais-impossiveis/): Bichos que fazem o que não devia dar pra fazer.
 - [Objetos com história](https://rafaelfwiermann.github.io/categoria/objetos-com-historia/): Coisas do dia a dia com uma origem que ninguém conta.
+- [Ciência do cotidiano](https://rafaelfwiermann.github.io/categoria/ciencia-do-cotidiano/): A ciência escondida nas coisas que você usa todo dia.
 
 ## Canal
 

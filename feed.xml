@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>Mundo em Segundos</title><link>https://rafaelfwiermann.github.io/</link>
 <description>Curiosidades e ciência com fonte: um fato surpreendente por vídeo, em cerca de um minuto, com a fonte pra você conferir.</description><language>pt-BR</language>
+<item><title>Por que +1 no terremoto libera 32x mais energia?</title>
+<link>https://rafaelfwiermann.github.io/fato/029-por-que-1-no-terremoto-libera-32x-mais-energia/</link><guid>https://rafaelfwiermann.github.io/fato/029-por-que-1-no-terremoto-libera-32x-mais-energia/</guid>
+<pubDate>Tue, 22 Dec 2026 19:30:00 -0300</pubDate>
+<description>A escala de magnitude é logarítmica: um número inteiro a mais libera cerca de 32 vezes mais energia. Fonte: USGS, Earthquake Magnitude, Energy Release, and Shaking Intensity.</description>
+<enclosure url="https://rafaelfwiermann.github.io/img/fatos/029.jpg" type="image/jpeg"/></item>
+<item><title>A Lua está fugindo da Terra — e um dia o eclipse acaba?</title>
+<link>https://rafaelfwiermann.github.io/fato/043-a-lua-esta-fugindo-da-terra-e-um-dia-o-eclipse-acaba/</link><guid>https://rafaelfwiermann.github.io/fato/043-a-lua-esta-fugindo-da-terra-e-um-dia-o-eclipse-acaba/</guid>
+<pubDate>Tue, 22 Dec 2026 15:30:00 -0300</pubDate>
+<description>A Lua se afasta 3,8 cm por ano, empurrada pela própria maré da Terra — medido com laser nos espelhos da Apollo. Um dia ela fica pequena demais pro eclipse total. Fonte: NASA GSFC.</description>
+<enclosure url="https://rafaelfwiermann.github.io/img/fatos/043.jpg" type="image/jpeg"/></item>
+<item><title>Nasceu com até 300 ossos — hoje, 206?</title>
+<link>https://rafaelfwiermann.github.io/fato/028-nasceu-com-ate-300-ossos-hoje-206/</link><guid>https://rafaelfwiermann.github.io/fato/028-nasceu-com-ate-300-ossos-hoje-206/</guid>
+<pubDate>Tue, 22 Dec 2026 12:30:00 -0300</pubDate>
+<description>Recém-nascidos têm 275 a 300 ossos; adultos, 206 — o resto se fundiu crescendo. Fonte: Cleveland Clinic.</description>
+<enclosure url="https://rafaelfwiermann.github.io/img/fatos/028.jpg" type="image/jpeg"/></item>
+<item><title>Os anéis de Saturno estão caindo em chuva?</title>
+<link>https://rafaelfwiermann.github.io/fato/052-os-aneis-de-saturno-estao-caindo-em-chuva/</link><guid>https://rafaelfwiermann.github.io/fato/052-os-aneis-de-saturno-estao-caindo-em-chuva/</guid>
+<pubDate>Tue, 22 Dec 2026 10:30:00 -0300</pubDate>
+<description>Saturno perde cerca de 10.000 kg de gelo por segundo dos anéis — uma chuva que pode apagar os anéis em menos de 100 milhões de anos. Fonte: NASA Science.</description>
+<enclosure url="https://rafaelfwiermann.github.io/img/fatos/052.jpg" type="image/jpeg"/></item>
+<item><title>A água-viva que volta a ser jovem?</title>
+<link>https://rafaelfwiermann.github.io/fato/027-a-agua-viva-que-volta-a-ser-jovem/</link><guid>https://rafaelfwiermann.github.io/fato/027-a-agua-viva-que-volta-a-ser-jovem/</guid>
+<pubDate>Tue, 22 Dec 2026 07:30:00 -0300</pubDate>
+<description>Turritopsis dohrnii reverte ao estágio juvenil e recomeça o ciclo de vida. Fonte: Smithsonian Magazine / PNAS.</description>
+<enclosure url="https://rafaelfwiermann.github.io/img/fatos/027.jpg" type="image/jpeg"/></item>
 <item><title>O Post-it nasceu de uma cola que não colava?</title>
 <link>https://rafaelfwiermann.github.io/fato/026-o-post-it-nasceu-de-uma-cola-que-nao-colava/</link><guid>https://rafaelfwiermann.github.io/fato/026-o-post-it-nasceu-de-uma-cola-que-nao-colava/</guid>
 <pubDate>Mon, 21 Dec 2026 19:30:00 -0300</pubDate>
